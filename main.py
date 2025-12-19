@@ -5,7 +5,7 @@ import PreMadeStories
 
 
 if __name__ ==  '__main__':
-    story_teller = StoryTeller(PreMadeStories.GirlsNight())
+    story_teller = StoryTeller(PreMadeStories.TemplateStory())
 
 
     while(True):
